@@ -1,0 +1,7 @@
+geopandas
+requests
+shapely
+pyogrio
+streamlit
+folium
+streamlit-folium

@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Data Files (Too large for GitHub)
+*.geojson
+*.zip
+*.csv
+
+# IDE
+.vscode/
+.idea/
