@@ -5,3 +5,4 @@ pyogrio
 streamlit
 folium
 streamlit-folium
+geopy
